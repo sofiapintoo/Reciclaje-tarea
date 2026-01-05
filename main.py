@@ -5,7 +5,7 @@ intents = discord.Intents.default()
 intents.message_content = True
 
 bot = commands.Bot(command_prefix= "/", intents=intents)
-TOKEN = "MTQ1NzM5OTI0NzYxMDcwODA0MA.GzhEnC.5G6UAjBtgNCqOt0e2gIdnzdUKFhfiyAEtmZot8"
+TOKEN = "XX"
 
 @bot.event
 async def on_ready():
